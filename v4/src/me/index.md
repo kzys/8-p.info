@@ -9,10 +9,6 @@ I bought this domain, [8-p.info](https://8-p.info/) in 2003. I was a college stu
 
 I'm @kzys on [GitHub](https://github.com/kzys/). I occasionally update [LinkedIn](https://www.linkedin.com/in/kazuyoshi/). These days I use <a rel="me" href="https://bsky.app/profile/8-p.info">Bluesky</a> more than <a rel="me" href="https://indieweb.social/@kzys">Mastodon</a>.
 
-## Now
-
-I have my [Now](/now/) page.
-
 ## Work
 
 I work for [Baseten](https://www.baseten.co/).
