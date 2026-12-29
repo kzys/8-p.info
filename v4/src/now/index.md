@@ -4,7 +4,9 @@ title: What Kazuyoshi is doing now
 
 # What Kazuyoshi is doing now
 
-2023-05-02
+<aside style="background: #fff4cc; padding: 0.75rem 1rem;">
+  I haven't updated this page since <time datetime="2023-05-02">May 2, 2023</time>.
+</aside>
 
 - I left [Amazon](/amazon/) and joined [Fly.io](https://fly.io/).
 - My "blog" is powered by [Buttondown](https://buttondown.email/kazuyoshi) this year.
