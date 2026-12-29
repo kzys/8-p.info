@@ -61,19 +61,81 @@ p {
     margin: 1rem 0;
 }
 
-table.name {
-    border-collapse: collapse;
-    margin: 0 auto;
-}
-table.name th, table.name td {
-    border: 1px solid #999;
+table.name-readings {
+    --gap: clamp(1.5rem, 6vw, 3rem);
+    width: 100%;
+    max-width: 40rem;
+    table-layout: fixed;
+    border-spacing: 0;
+    margin: 1.5rem auto;
     text-align: center;
+    line-height: 1.3;
+    font-size: clamp(.8rem, 2.5vw, 1rem);
 }
-table.name th {
+
+.name-readings col:first-child {
+    width: 4.5em;
+}
+
+.name-readings th {
     font-weight: normal;
+    color: #666;
 }
-table.name td {
-    font-size: 200%;
+
+.name-readings th:first-child {
+    text-align: left;
+}
+
+.name-readings td {
+    font-size: clamp(1rem, 4vw, 1.75rem);
+}
+
+.name-readings tr:nth-child(2) td {
+    font-size: clamp(1.6rem, 6vw, 2.5rem);
+}
+
+.name-readings :is(th, td) {
+    position: relative;
+    padding: 0;
+    --line: #ccc;
+}
+
+.name-readings tr:not(:last-child) > * {
+    padding-bottom: var(--gap);
+}
+
+.name-readings svg, .name-readings tr:not(:last-child) td:not(:first-child, [colspan])::after {
+    position: absolute;
+    bottom: 0;
+    height: var(--gap);
+    pointer-events: none;
+}
+
+.name-readings svg {
+    left: 0;
+    width: 100%;
+    fill: none;
+    stroke: var(--line);
+}
+
+.name-readings path {
+    vector-effect: non-scaling-stroke;
+    stroke-width: 2px;
+}
+
+.name-readings tr:not(:last-child) td:not(:first-child, [colspan])::after {
+    content: "";
+    left: calc(50% - 1px);
+    border-left: 2px solid var(--line);
+}
+
+.v4_src_me_index [data-name]:hover,
+.name-readings .highlight,
+.name-readings tr:not(:last-child) > :hover:not(:first-child) {
+    --line: currentColor;
+    color: #000;
+    background-color: #ffec99;
+    background-clip: content-box;
 }
 
 h4 {
