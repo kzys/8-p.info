@@ -3,7 +3,7 @@ title: 8-p.info
 ---
 <main class="narrow" id="dots">
   <h1 class="visually-hidden">Time in dots</h1>
-  <p class="intro">Nowadays I mainly update <a href="https://explain.8-p.info/">explain.8-p.info</a>.</p>
+  <p class="intro"><span id="greeting">Hello!</span> My name is <a href="/me/">Kazuyoshi Kato</a>. Nowadays I mainly update <a href="https://explain.8-p.info/">explain.8-p.info</a>.</p>
 
   <div id="spans" hidden>
     <div class="span" data-span="month"><h2></h2><div class="days" aria-hidden="true"></div><p class="note">One dot is one day, one line is one week starting on Sunday.</p></div>
@@ -109,6 +109,10 @@ title: 8-p.info
 
      var birth = new Date(BIRTHDAY[0], BIRTHDAY[1] - 1, BIRTHDAY[2]);
      var now = new Date();
+     var hour = now.getHours();
+     document.getElementById('greeting').textContent =
+         hour < 12 ? 'Good morning!' : hour < 18 ? 'Good afternoon!' : 'Good evening!';
+
      var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
      var thisYear = now.getFullYear();
      var thisMonth = now.getMonth();
